@@ -65,7 +65,7 @@ jobs:
               urllib.request.urlopen(req, timeout=30)
 
           WAITLIST_MARKERS = ["대기자 명단", "Join the waitlist", "Join The Waitlist", "waitlist"]
-          ADDTOBAG_MARKERS = ["장바구니에 담기", "Add to Shopping Bag", "Add to Bag"]
+          ADDTOBAG_MARKERS = ["쇼핑백에 담기", "장바구니에 담기", "Add to Shopping Bag", "Add to Bag"]
 
           def check_json():
               # Shopify 재고 데이터베이스 값 (1차 신호 — 가끔 몇 분간 실제와 어긋날 수 있음)
